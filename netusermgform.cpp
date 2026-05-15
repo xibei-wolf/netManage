@@ -14,7 +14,6 @@ NetUserMgForm::NetUserMgForm(QWidget *parent)
 
     db = DB::getDB();
 
-    currentPage = 1;
     loadData();//加载所有用户数据
 }
 

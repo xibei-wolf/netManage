@@ -2778,6 +2778,7 @@ release/tableform.o: ../../tableform.cpp ../../tableform.h \
 		C:/qt/6.8.3/mingw_64/include/QtCore/QDebug \
 		ui_tableform.h \
 		C:/qt/6.8.3/mingw_64/include/QtCore/QVariant \
+		C:/qt/6.8.3/mingw_64/include/QtGui/QIcon \
 		C:/qt/6.8.3/mingw_64/include/QtWidgets/QApplication \
 		C:/qt/6.8.3/mingw_64/include/QtWidgets/qapplication.h \
 		C:/qt/6.8.3/mingw_64/include/QtWidgets/QHBoxLayout \
