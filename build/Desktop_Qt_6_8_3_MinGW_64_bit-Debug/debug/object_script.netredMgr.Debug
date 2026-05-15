@@ -1,0 +1,15 @@
+debug/db.o
+debug/loggin.o
+debug/main.o
+debug/mainwindow.o
+debug/netuserform.o
+debug/netusermgform.o
+debug/tableform.o
+debug/qrc_headers.o
+debug/qrc_icons.o
+debug/qrc_qss.o
+debug/moc_loggin.o
+debug/moc_mainwindow.o
+debug/moc_netuserform.o
+debug/moc_netusermgform.o
+debug/moc_tableform.o

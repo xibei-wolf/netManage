@@ -1,0 +1,28 @@
+# Qt 编译输出目录
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+
+# 编译输出
+debug/
+release/
+*.obj
+*.exe
+*.dll
+
+# Qt 自动生成的用户配置文件
+*.pro.user
+*.pro.user.*
+*.qmake.stash
+.qtcreator/
+
+# IDE 配置
+.vscode/
+.vs/
+.idea/
+
+# 临时文件
+*.log
+*.tmp

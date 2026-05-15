@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>600</width>
+    <height>450</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>MainWindow</string>
+  </property>
+  <property name="toolButtonStyle">
+   <enum>Qt::ToolButtonStyle::ToolButtonTextBesideIcon</enum>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>600</width>
+     <height>18</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menu">
+    <property name="title">
+     <string>网红入驻</string>
+    </property>
+    <addaction name="addnetaction"/>
+    <addaction name="netmgaction"/>
+    <addaction name="apply"/>
+    <addaction name="separator"/>
+    <addaction name="exit"/>
+   </widget>
+   <widget class="QMenu" name="cartmenu">
+    <property name="title">
+     <string>打卡管理</string>
+    </property>
+   </widget>
+   <widget class="QMenu" name="servicemenu">
+    <property name="title">
+     <string>服务</string>
+    </property>
+   </widget>
+   <widget class="QMenu" name="aboutmenu">
+    <property name="tearOffEnabled">
+     <bool>false</bool>
+    </property>
+    <property name="title">
+     <string>关于</string>
+    </property>
+    <property name="separatorsCollapsible">
+     <bool>false</bool>
+    </property>
+    <property name="toolTipsVisible">
+     <bool>false</bool>
+    </property>
+   </widget>
+   <addaction name="menu"/>
+   <addaction name="cartmenu"/>
+   <addaction name="servicemenu"/>
+   <addaction name="aboutmenu"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <widget class="QToolBar" name="toolBar">
+   <property name="windowTitle">
+    <string>toolBar</string>
+   </property>
+   <attribute name="toolBarArea">
+    <enum>TopToolBarArea</enum>
+   </attribute>
+   <attribute name="toolBarBreak">
+    <bool>false</bool>
+   </attribute>
+  </widget>
+  <action name="addnetaction">
+   <property name="icon">
+    <iconset>
+     <normaloff>:/icons/ic_assignment.png</normaloff>:/icons/ic_assignment.png</iconset>
+   </property>
+   <property name="text">
+    <string>添加网红</string>
+   </property>
+   <property name="font">
+    <font>
+     <pointsize>10</pointsize>
+    </font>
+   </property>
+   <property name="iconVisibleInMenu">
+    <bool>true</bool>
+   </property>
+  </action>
+  <action name="apply">
+   <property name="icon">
+    <iconset>
+     <normaloff>:/icons/ic_apply.png</normaloff>:/icons/ic_apply.png</iconset>
+   </property>
+   <property name="text">
+    <string>入驻申请管理</string>
+   </property>
+  </action>
+  <action name="exit">
+   <property name="icon">
+    <iconset>
+     <normaloff>:/icons/ic_exit.png</normaloff>:/icons/ic_exit.png</iconset>
+   </property>
+   <property name="text">
+    <string>退出</string>
+   </property>
+  </action>
+  <action name="netmgaction">
+   <property name="text">
+    <string>网红管理</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

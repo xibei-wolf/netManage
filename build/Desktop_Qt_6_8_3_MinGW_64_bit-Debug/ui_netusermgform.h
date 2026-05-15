@@ -1,0 +1,169 @@
+/********************************************************************************
+** Form generated from reading UI file 'netusermgform.ui'
+**
+** Created by: Qt User Interface Compiler version 6.8.3
+**
+** WARNING! All changes made in this file will be lost when recompiling UI file!
+********************************************************************************/
+
+#ifndef UI_NETUSERMGFORM_H
+#define UI_NETUSERMGFORM_H
+
+#include <QtCore/QVariant>
+#include <QtGui/QIcon>
+#include <QtWidgets/QApplication>
+#include <QtWidgets/QFrame>
+#include <QtWidgets/QGridLayout>
+#include <QtWidgets/QHBoxLayout>
+#include <QtWidgets/QHeaderView>
+#include <QtWidgets/QLabel>
+#include <QtWidgets/QLineEdit>
+#include <QtWidgets/QSpacerItem>
+#include <QtWidgets/QTableWidget>
+#include <QtWidgets/QToolButton>
+#include <QtWidgets/QWidget>
+#include <tableform.h>
+
+QT_BEGIN_NAMESPACE
+
+class Ui_NetUserMgForm
+{
+public:
+    QGridLayout *gridLayout;
+    QLineEdit *searchEdit;
+    QToolButton *searchButton;
+    QLabel *label;
+    QWidget *pagewidget;
+    QHBoxLayout *horizontalLayout;
+    QLabel *label_2;
+    QLabel *totaltabel;
+    QSpacerItem *horizontalSpacer;
+    QFrame *line;
+    tableForm *btnwidget;
+    QSpacerItem *horizontalSpacer_2;
+    QLabel *curinfotabel;
+    QTableWidget *tableWidget;
+
+    void setupUi(QWidget *NetUserMgForm)
+    {
+        if (NetUserMgForm->objectName().isEmpty())
+            NetUserMgForm->setObjectName("NetUserMgForm");
+        NetUserMgForm->resize(547, 362);
+        gridLayout = new QGridLayout(NetUserMgForm);
+        gridLayout->setObjectName("gridLayout");
+        searchEdit = new QLineEdit(NetUserMgForm);
+        searchEdit->setObjectName("searchEdit");
+
+        gridLayout->addWidget(searchEdit, 0, 1, 1, 1);
+
+        searchButton = new QToolButton(NetUserMgForm);
+        searchButton->setObjectName("searchButton");
+        QIcon icon;
+        icon.addFile(QString::fromUtf8(":/ic_search.png"), QSize(), QIcon::Mode::Normal, QIcon::State::Off);
+        searchButton->setIcon(icon);
+
+        gridLayout->addWidget(searchButton, 0, 2, 1, 1);
+
+        label = new QLabel(NetUserMgForm);
+        label->setObjectName("label");
+
+        gridLayout->addWidget(label, 0, 0, 1, 1);
+
+        pagewidget = new QWidget(NetUserMgForm);
+        pagewidget->setObjectName("pagewidget");
+        horizontalLayout = new QHBoxLayout(pagewidget);
+        horizontalLayout->setObjectName("horizontalLayout");
+        label_2 = new QLabel(pagewidget);
+        label_2->setObjectName("label_2");
+
+        horizontalLayout->addWidget(label_2);
+
+        totaltabel = new QLabel(pagewidget);
+        totaltabel->setObjectName("totaltabel");
+
+        horizontalLayout->addWidget(totaltabel);
+
+        horizontalSpacer = new QSpacerItem(40, 8, QSizePolicy::Policy::Expanding, QSizePolicy::Policy::Minimum);
+
+        horizontalLayout->addItem(horizontalSpacer);
+
+        line = new QFrame(pagewidget);
+        line->setObjectName("line");
+        line->setFrameShape(QFrame::Shape::HLine);
+        line->setFrameShadow(QFrame::Shadow::Sunken);
+
+        horizontalLayout->addWidget(line);
+
+        btnwidget = new tableForm(pagewidget);
+        btnwidget->setObjectName("btnwidget");
+
+        horizontalLayout->addWidget(btnwidget);
+
+        horizontalSpacer_2 = new QSpacerItem(40, 8, QSizePolicy::Policy::Expanding, QSizePolicy::Policy::Minimum);
+
+        horizontalLayout->addItem(horizontalSpacer_2);
+
+        curinfotabel = new QLabel(pagewidget);
+        curinfotabel->setObjectName("curinfotabel");
+
+        horizontalLayout->addWidget(curinfotabel);
+
+
+        gridLayout->addWidget(pagewidget, 3, 0, 1, 3);
+
+        tableWidget = new QTableWidget(NetUserMgForm);
+        if (tableWidget->columnCount() < 6)
+            tableWidget->setColumnCount(6);
+        QTableWidgetItem *__qtablewidgetitem = new QTableWidgetItem();
+        tableWidget->setHorizontalHeaderItem(0, __qtablewidgetitem);
+        QTableWidgetItem *__qtablewidgetitem1 = new QTableWidgetItem();
+        tableWidget->setHorizontalHeaderItem(1, __qtablewidgetitem1);
+        QTableWidgetItem *__qtablewidgetitem2 = new QTableWidgetItem();
+        tableWidget->setHorizontalHeaderItem(2, __qtablewidgetitem2);
+        QTableWidgetItem *__qtablewidgetitem3 = new QTableWidgetItem();
+        tableWidget->setHorizontalHeaderItem(3, __qtablewidgetitem3);
+        QTableWidgetItem *__qtablewidgetitem4 = new QTableWidgetItem();
+        tableWidget->setHorizontalHeaderItem(4, __qtablewidgetitem4);
+        QTableWidgetItem *__qtablewidgetitem5 = new QTableWidgetItem();
+        tableWidget->setHorizontalHeaderItem(5, __qtablewidgetitem5);
+        tableWidget->setObjectName("tableWidget");
+
+        gridLayout->addWidget(tableWidget, 1, 0, 1, 3);
+
+
+        retranslateUi(NetUserMgForm);
+
+        QMetaObject::connectSlotsByName(NetUserMgForm);
+    } // setupUi
+
+    void retranslateUi(QWidget *NetUserMgForm)
+    {
+        NetUserMgForm->setWindowTitle(QCoreApplication::translate("NetUserMgForm", "Form", nullptr));
+        searchButton->setText(QCoreApplication::translate("NetUserMgForm", "...", nullptr));
+        label->setText(QCoreApplication::translate("NetUserMgForm", "\346\220\234\347\264\242\345\205\263\351\224\256\345\255\227", nullptr));
+        label_2->setText(QCoreApplication::translate("NetUserMgForm", "\346\200\273\346\225\260\357\274\232", nullptr));
+        totaltabel->setText(QCoreApplication::translate("NetUserMgForm", "TextLabel", nullptr));
+        curinfotabel->setText(QCoreApplication::translate("NetUserMgForm", "TextLabel", nullptr));
+        QTableWidgetItem *___qtablewidgetitem = tableWidget->horizontalHeaderItem(0);
+        ___qtablewidgetitem->setText(QCoreApplication::translate("NetUserMgForm", "ID", nullptr));
+        QTableWidgetItem *___qtablewidgetitem1 = tableWidget->horizontalHeaderItem(1);
+        ___qtablewidgetitem1->setText(QCoreApplication::translate("NetUserMgForm", "\347\224\250\346\210\267\345\220\215", nullptr));
+        QTableWidgetItem *___qtablewidgetitem2 = tableWidget->horizontalHeaderItem(2);
+        ___qtablewidgetitem2->setText(QCoreApplication::translate("NetUserMgForm", "\347\275\221\347\272\242\345\220\215", nullptr));
+        QTableWidgetItem *___qtablewidgetitem3 = tableWidget->horizontalHeaderItem(3);
+        ___qtablewidgetitem3->setText(QCoreApplication::translate("NetUserMgForm", "\346\211\213\346\234\272\345\217\267", nullptr));
+        QTableWidgetItem *___qtablewidgetitem4 = tableWidget->horizontalHeaderItem(4);
+        ___qtablewidgetitem4->setText(QCoreApplication::translate("NetUserMgForm", "\345\233\276\345\203\217", nullptr));
+        QTableWidgetItem *___qtablewidgetitem5 = tableWidget->horizontalHeaderItem(5);
+        ___qtablewidgetitem5->setText(QCoreApplication::translate("NetUserMgForm", "\346\223\215\344\275\234", nullptr));
+    } // retranslateUi
+
+};
+
+namespace Ui {
+    class NetUserMgForm: public Ui_NetUserMgForm {};
+} // namespace Ui
+
+QT_END_NAMESPACE
+
+#endif // UI_NETUSERMGFORM_H

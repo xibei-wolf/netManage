@@ -1,0 +1,15 @@
+release/db.o
+release/loggin.o
+release/main.o
+release/mainwindow.o
+release/netuserform.o
+release/netusermgform.o
+release/tableform.o
+release/qrc_headers.o
+release/qrc_icons.o
+release/qrc_qss.o
+release/moc_loggin.o
+release/moc_mainwindow.o
+release/moc_netuserform.o
+release/moc_netusermgform.o
+release/moc_tableform.o

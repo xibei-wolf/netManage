@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/">
+        <file>lightblue.css</file>
+        <file>blacksoft.css</file>
+        <file>flatgray.css</file>
+    </qresource>
+</RCC>

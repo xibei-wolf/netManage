@@ -1,0 +1,9 @@
+<RCC>
+    <qresource prefix="/">
+        <file>ic_assignment (2).png</file>
+        <file>ic_remove.png</file>
+        <file>ic_search.png</file>
+        <file>before.png</file>
+        <file>next.png</file>
+    </qresource>
+</RCC>

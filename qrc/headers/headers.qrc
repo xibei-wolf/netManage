@@ -1,0 +1,7 @@
+<RCC>
+    <qresource prefix="/heads">
+        <file>default.png</file>
+        <file>cat2.jpg</file>
+        <file>cat3.png</file>
+    </qresource>
+</RCC>
