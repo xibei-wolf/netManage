@@ -29,7 +29,7 @@ void NetUserForm::on_submitButton_clicked()
         return;
     }
 
-    ret = db->insertquery("t_user","(name,pwd)",name,pwd);
+    ret = db->insertquery("t_user","name,pwd",name,pwd);
     if(ret!=1){
         QMessageBox::information(this,"错误",db->error());
         return;
@@ -42,7 +42,7 @@ void NetUserForm::on_submitButton_clicked()
         return;
     }
 
-    ret= db->insertquery("t_netuser","(uid,nickName,phone)",userId,nickname,phone);
+    ret= db->insertquery("t_netuser","uid,nickName,phone",userId,nickname,phone);
 
     if(ret==1){
         QMessageBox::information(this,"入驻提示","入驻成功！");

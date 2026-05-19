@@ -40,6 +40,10 @@
     <property name="title">
      <string>打卡管理</string>
     </property>
+    <addaction name="typeAction"/>
+    <addaction name="placeAction"/>
+    <addaction name="separator"/>
+    <addaction name="actionlist"/>
    </widget>
    <widget class="QMenu" name="servicemenu">
     <property name="title">
@@ -115,6 +119,24 @@
   <action name="netmgaction">
    <property name="text">
     <string>网红管理</string>
+   </property>
+  </action>
+  <action name="typeAction">
+   <property name="text">
+    <string>类别管理</string>
+   </property>
+  </action>
+  <action name="placeAction">
+   <property name="text">
+    <string>新增打卡地</string>
+   </property>
+   <property name="toolTip">
+    <string>打卡地管理</string>
+   </property>
+  </action>
+  <action name="actionlist">
+   <property name="text">
+    <string>打卡地列表</string>
    </property>
   </action>
  </widget>

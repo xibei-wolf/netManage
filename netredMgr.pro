@@ -9,28 +9,34 @@ CONFIG += c++17
 #DEFINES += QT_DISABLE_DEPRECATED_BEFORE=0x060000    # disables all the APIs deprecated before Qt 6.0.0
 
 SOURCES += \
+    attrform.cpp \
     db.cpp \
     loggin.cpp \
     main.cpp \
     mainwindow.cpp \
     netuserform.cpp \
     netusermgform.cpp \
-    tableform.cpp
+    tableform.cpp \
+    typeform.cpp
 
 HEADERS += \
+    attrform.h \
     db.h \
     loggin.h \
     mainwindow.h \
     netuserform.h \
     netusermgform.h \
-    tableform.h
+    tableform.h \
+    typeform.h
 
 FORMS += \
+    attrform.ui \
     loggin.ui \
     mainwindow.ui \
     netuserform.ui \
     netusermgform.ui \
-    tableform.ui
+    tableform.ui \
+    typeform.ui
 
 # Default rules for deployment.
 qnx: target.path = /tmp/$${TARGET}/bin

@@ -4,6 +4,8 @@
 #include <QMainWindow>
 #include "netuserform.h"
 #include "netusermgform.h"
+#include "typeform.h"
+#include "attrform.h"
 
 QT_BEGIN_NAMESPACE
 namespace Ui {

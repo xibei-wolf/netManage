@@ -23,13 +23,19 @@ private:
     Ui::NetUserMgForm *ui;
     DB *db;
 
-    int pageSize = 5;      // 每页显示 5 条
+    int pageSize = 7;
     int currentPage = 1;   // 当前页
     int totalCount = 0;    // 总记录数
     int totalPage = 0;     // 总记录页
 
+     QString searchKey;
+
 public:
     void loadData();
+
+private slots:
+    void onSearch();
+    void onReset();
 };
 
 #endif // NETUSERMGFORM_H

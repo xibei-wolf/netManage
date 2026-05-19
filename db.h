@@ -41,11 +41,13 @@ public:
     template<class Func>
     bool comquery(const QString & s,Func func){
         QSqlQuery q(mysql);
+
         if(!q.exec(s)){
             errmsg.clear();
             errmsg = q.lastError().text();
             return false;
         }
+
         func(q);
         return true;
     }
@@ -57,7 +59,7 @@ public:
 
     //增
     //insert into t_user(?,?) values("?", "?");
-    //ret = db->insertquery("t_user","(name,pwd)",name,pwd);
+    //ret = db->insertquery("t_user","name,pwd",name,pwd);
     template<class ...Args>
     bool insertquery(const QString & tablename,const QString& colm,Args&&...args){
         QList<QVariant> arglist{args...};
@@ -66,7 +68,7 @@ public:
 
         for(int i=0;i<arglist.size();i++){placehoder<<"?";}
 
-        QString sql = QString("insert into %1 %2 values (%3)").arg(tablename).arg(colm).arg(placehoder.join(','));
+        QString sql = QString("insert into %1 (%2) values (%3)").arg(tablename).arg(colm).arg(placehoder.join(','));
 
         qDebug()<<sql;
 
@@ -78,8 +80,8 @@ public:
         }
 
         if(!q.exec()){
+            errmsg.clear();
             errmsg = q.lastError().text();
-            qDebug()<<errmsg;
             return false;
         }
         return true;
@@ -170,18 +172,18 @@ public:
 
         QList<QVariant> arglist{arg...};
 
-        errmsg.clear();
+
         if(arglist.size()>0){
             qDebug()<<"have args";
             sql +=" where ";
             sql += where;
             q.prepare(sql);//预处理语句 带'?'
             for(int i=0;i<arglist.size();i++){q.bindValue(i,arglist[i]);}
-            if(!q.exec()){errmsg = q.lastError().text();}
+            if(!q.exec()){errmsg.clear();errmsg = q.lastError().text();}
             qDebug()<<q.executedQuery();
         }else{
             qDebug()<<"no args";
-            if(!q.exec(sql)){errmsg = q.lastError().text();}
+            if(!q.exec(sql)){errmsg.clear();errmsg = q.lastError().text();}
         }
         int rows = 0;
         while(q.next()){rows++;}
@@ -213,11 +215,13 @@ public:
                 q.bindValue(i,arglist[i]);
             }
             if(!q.exec()){
+                errmsg.clear();
                 errmsg = q.lastError().text();
             }
         }else{
             qDebug()<<"no args";
             if(!q.exec(sql)){
+                errmsg.clear();
                 errmsg = q.lastError().text();
             }
         }

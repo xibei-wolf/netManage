@@ -28,6 +28,9 @@ public:
     QAction *apply;
     QAction *exit;
     QAction *netmgaction;
+    QAction *typeAction;
+    QAction *placeAction;
+    QAction *actionlist;
     QWidget *centralwidget;
     QMenuBar *menubar;
     QMenu *menu;
@@ -64,6 +67,12 @@ public:
         exit->setIcon(icon2);
         netmgaction = new QAction(MainWindow);
         netmgaction->setObjectName("netmgaction");
+        typeAction = new QAction(MainWindow);
+        typeAction->setObjectName("typeAction");
+        placeAction = new QAction(MainWindow);
+        placeAction->setObjectName("placeAction");
+        actionlist = new QAction(MainWindow);
+        actionlist->setObjectName("actionlist");
         centralwidget = new QWidget(MainWindow);
         centralwidget->setObjectName("centralwidget");
         MainWindow->setCentralWidget(centralwidget);
@@ -98,6 +107,10 @@ public:
         menu->addAction(apply);
         menu->addSeparator();
         menu->addAction(exit);
+        cartmenu->addAction(typeAction);
+        cartmenu->addAction(placeAction);
+        cartmenu->addSeparator();
+        cartmenu->addAction(actionlist);
 
         retranslateUi(MainWindow);
 
@@ -111,6 +124,12 @@ public:
         apply->setText(QCoreApplication::translate("MainWindow", "\345\205\245\351\251\273\347\224\263\350\257\267\347\256\241\347\220\206", nullptr));
         exit->setText(QCoreApplication::translate("MainWindow", "\351\200\200\345\207\272", nullptr));
         netmgaction->setText(QCoreApplication::translate("MainWindow", "\347\275\221\347\272\242\347\256\241\347\220\206", nullptr));
+        typeAction->setText(QCoreApplication::translate("MainWindow", "\347\261\273\345\210\253\347\256\241\347\220\206", nullptr));
+        placeAction->setText(QCoreApplication::translate("MainWindow", "\346\226\260\345\242\236\346\211\223\345\215\241\345\234\260", nullptr));
+#if QT_CONFIG(tooltip)
+        placeAction->setToolTip(QCoreApplication::translate("MainWindow", "\346\211\223\345\215\241\345\234\260\347\256\241\347\220\206", nullptr));
+#endif // QT_CONFIG(tooltip)
+        actionlist->setText(QCoreApplication::translate("MainWindow", "\346\211\223\345\215\241\345\234\260\345\210\227\350\241\250", nullptr));
         menu->setTitle(QCoreApplication::translate("MainWindow", "\347\275\221\347\272\242\345\205\245\351\251\273", nullptr));
         cartmenu->setTitle(QCoreApplication::translate("MainWindow", "\346\211\223\345\215\241\347\256\241\347\220\206", nullptr));
         servicemenu->setTitle(QCoreApplication::translate("MainWindow", "\346\234\215\345\212\241", nullptr));

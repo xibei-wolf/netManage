@@ -43,7 +43,7 @@ void loggin::on_registButton_clicked()
 
     //db->insertquery("t_user","adbc","123");
 
-    if(DB::getDB()->insertquery("t_user","(name,pwd)",acount,pws)){
+    if(DB::getDB()->insertquery("t_user","name,pwd",acount,pws)){
         QMessageBox::warning(this,"提示","注册成功！请登录");
     }else{
         QMessageBox::warning(this,"提示","注册失败！请重试\n"+DB::getDB()->error());

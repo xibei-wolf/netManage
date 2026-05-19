@@ -15,6 +15,26 @@ NetUserMgForm::NetUserMgForm(QWidget *parent)
     db = DB::getDB();
 
     loadData();//加载所有用户数据
+
+    connect(ui->edit_search,&QLineEdit::editingFinished,this,&NetUserMgForm::onSearch);
+    connect(ui->btn_search, &QPushButton::clicked, this, &NetUserMgForm::onSearch);
+    connect(ui->btn_reset, &QPushButton::clicked, this, &NetUserMgForm::onReset);
+
+}
+
+void NetUserMgForm::onSearch()
+{
+    searchKey = ui->edit_search->text().trimmed(); // 获取输入内容
+    currentPage = 1; // 搜索后回到第一页
+    loadData();
+}
+
+void NetUserMgForm::onReset()
+{
+    ui->edit_search->clear();
+    searchKey.clear();
+    currentPage = 1;
+    loadData();
 }
 
 NetUserMgForm::~NetUserMgForm()
@@ -23,25 +43,29 @@ NetUserMgForm::~NetUserMgForm()
 }
 
 void NetUserMgForm::loadData(){
-//ID 用户名 网红名 手机号 图像 操作
-//id name nickName phone avatar
+    QString where;
+    if (!searchKey.isEmpty())
+    {
+        where = QString(" WHERE name LIKE '%%1%' OR nickName LIKE '%%1%' OR phone LIKE '%%1%'").arg(searchKey);
+    }
 
-    db->comquery("select  count(1) as cnt from v_netinfo",
-                    [&](QSqlQuery& q){
-                        if(q.next()){totalCount = q.value(0).toInt();}});
+    QString countSql = "SELECT COUNT(1) AS cnt FROM v_netinfo" + where;
+    db->comquery(countSql, [&](QSqlQuery& q){
+        if(q.next()) totalCount = q.value(0).toInt();
+    });
 
-    ui->totaltabel->clear();
     ui->totaltabel->setText(QString::number(totalCount));
-
 
     int offset = (currentPage - 1) * pageSize;
 
-    QString sql = QString("select * from v_netinfo limit %1 offset %2")
+    QString sql = QString("SELECT * FROM v_netinfo %1 LIMIT %2 OFFSET %3")
+                      .arg(where)
                       .arg(pageSize)
                       .arg(offset);
 
     ui->tableWidget->setRowCount(0);
     int r = 0;
+
 
     db->comquery(sql,[&](QSqlQuery& q){
             while (q.next()) {

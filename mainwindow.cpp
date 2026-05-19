@@ -23,6 +23,17 @@ MainWindow::MainWindow(QWidget *parent)
         setCentralWidget(form);
     });
 
+    connect(ui->typeAction,&QAction::triggered,[=]{
+        typeForm* form = new typeForm();
+        takeCentralWidget();
+        setCentralWidget(form);
+    });
+
+    connect(ui->placeAction,&QAction::triggered,[=]{
+        AttrForm* form = new AttrForm();
+        takeCentralWidget();
+        setCentralWidget(form);
+    });
 }
 
 void MainWindow::loadStyle(){
